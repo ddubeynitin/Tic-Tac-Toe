@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../Stylesheet/bootstrap.css">
+    <style>
+        .btnSize{
+            width:80px;
+            height: 80px;
+            font-size: 40px;
+        }
+    </style>
+</head> 
+<body  style="background-color: black;">
+    <div class="container text-center mt-5 text-warning border rounded p-3" style="font-family:monospace; font-size: 30px; background-image:linear-gradient(blue,purple); box-shadow: 4px 8px 0px white;"> 
+        <h2>Tic-Tac-Toe</h2>    
+    </div>
+    <div class="container d-flex justify-content-center  p-5 " >
+        <div class="sec1 p-5 border w-50 rounded " style="background-image:linear-gradient(blue,purple); box-shadow: 8px 8px 0px white;">
+            <p id="labelofPlayersTurn" class="text-center text-danger fw-bold p-2 border rounded" style="font-family:monospace"> Players Turn </p>        
+            <br>
+            <div class=" container" >
+                <div class="row text-center m-2">
+                    <div class="col">
+                        <button id="btn1" class="btnSize btn border bg-transparent" ></button> &nbsp;
+                        <button id="btn2" class="btnSize btn border bg-transparent" ></button> &nbsp;
+                        <button id="btn3" class="btnSize btn border bg-transparent" ></button> &nbsp;
+                    </div>
+                </div>
+                 <div class="row text-center mt-2">
+                    <div class="col m-2">
+                        <button id="btn4" class="btnSize btn border bg-transparent" ></button> &nbsp;
+                        <button id="btn5" class="btnSize btn border bg-transparent" ></button> &nbsp;
+                        <button id="btn6" class="btnSize btn border bg-transparent" ></button> &nbsp;
+                    </div>
+                 </div>
+                 <div class="row text-center mt-2">
+                    <div class="col">
+                        <button id="btn7" class="btnSize btn border bg-transparent" ></button> &nbsp;
+                        <button id="btn8" class="btnSize btn border bg-transparent" ></button> &nbsp;
+                        <button id="btn9" class="btnSize btn border bg-transparent" ></button> &nbsp;
+                    </div>
+                 </div>
+                
+            </div>
+        </div>
+        <div class="sec2 p-5 border rounded ml-5" style="background-image:linear-gradient(blue,purple); box-shadow: 8px 8px 0px white;" >
+           
+            <p class="text-white"> OPTIONS :  </p>
+            <button id="restartBtn" class="btn btn-warning">New Round</button> <br> <br> 
+            <button id="newGameBtn" class="btn btn-danger">New Game</button>
+
+        </div>
+
+        <div class="startBox p-5 position-absolute text-center text-white mt-4 " style="background-image:linear-gradient(rgb(40, 37, 37),rgb(46, 183, 221),black); 
+            top: 50%; left: 50%; transform: translate(-50%, -50%); border-radius: 20px 0 20px 0; width: 30%; box-shadow: 8px 8px 0px white;">
+
+            <label class="fw-bold " style="font-family: fantasy;"> Start the GAME </label>
+            <div class="border rounded  d-flex">
+                <p class="text-danger m-2"> X </p>
+                <input type="text" id="txtbx1" class="form-control ml-2 border-0" placeholder="Enter Player1 name">
+            </div>
+
+            <div class="border rounded d-flex mt-2">        
+                <p class="text-warning m-2"> O </p>
+                <input type="text" id="txtbx2" class="form-control ml-2" placeholder="Enter Player2 name">
+            </div> <br>
+             <button id="startBtn" class="btn btn-success">START</button>
+        </div>
+
+        <div class="tossBox d-none text-center p-5 border position-absolute text-white m-5 border-danger translate-middle-y" style="background-color: black; border-radius: 50%; width: 200px; height: 200px; box-shadow: 8px 8px 0px white;" >
+
+           <label class="fw-bold text-black" style="font-family: fantasy;">Toss Time! </label> <br>
+            <button id="tossBtn" class="btn btn-success">TOSS</button>
+           
+        </div>
+        <div class="tossBoxNext w-25 p-5 d-none border position-absolute text-center mt-5 text-warning translate-middle-x" style="background-color: black; border-radius: 10px; box-shadow: 8px 8px 0px white;" >
+
+           <label class="fw-bold text-black" style="font-family: fantasy;">Player 1 Choose the Toss</label> <br>
+            <button id="headTossBtn" class="btn btn-danger" value="0" >Head</button>
+            <button id="tailTossBtn" class="btn btn-primary" value="1" >Tail</button>
+           
+        </div>
+
+        <div class="winnerBoard d-none w-25 p-5 border position-absolute text-center mt-5 text-warning translate-middle-x" style="background-color: black; border-radius: 10px; box-shadow: 8px 8px 0px white;" >
+            <label class="fw-bold text-black" style="font-family: fantasy;"><span class="bg-secondary"> Congratulations!</span></label> <br>
+            <p id="winnerName" class="text-danger fw-bold">Winner ' Nitin '</p>
+            <button id="winnerBoardCloseBtn" class="btn p-0 border bg-transparent text-danger position-absolute" style="top:10px; left:88%; width:25px; height: 25px; font-size:15px;">X</button>
+            
+        </div>
+
+    </div>
+<script src="TicTacToe_Script.js"></script>
+</body>
+</html>
